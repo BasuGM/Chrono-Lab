@@ -1,0 +1,49 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  min-width: 160px;
+  padding: 4px 16px;
+  border: 3px solid transparent;
+  border-radius: var(--radius-control);
+  font-family: var(--font-text);
+  font-size: var(--text-ui);
+  font-weight: var(--weight-medium);
+  line-height: 16.8px;
+  text-align: center;
+  transition:
+    border-color var(--duration) var(--ease),
+    background-color var(--duration) var(--ease),
+    color var(--duration) var(--ease);
+}
+
+.wide {
+  width: 200px;
+}
+
+.primary {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.primary:hover {
+  background: var(--color-blue-hover);
+}
+
+.secondary {
+  background: var(--color-white);
+  color: var(--color-graphite);
+}
+
+.secondary:hover {
+  background: var(--color-ash);
+}
+
+.button:focus-visible {
+  border-color: var(--color-carbon);
+}
+
+.primary:focus-visible {
+  border-color: var(--color-white);
+}

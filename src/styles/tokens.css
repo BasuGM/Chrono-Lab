@@ -1,0 +1,42 @@
+/* Tesla-inspired tokens for ChronoLab
+   Universal Sans is not freely available; Display vs Text is size/weight only. */
+
+:root {
+  --color-blue: #3E6AE1;
+  --color-blue-hover: #3458c4;
+  --color-white: #FFFFFF;
+  --color-carbon: #171A20;
+  --color-graphite: #393C41;
+  --color-pewter: #5C5E62;
+  --color-silver: #8E8E8E;
+  --color-cloud: #EEEEEE;
+  --color-pale: #D0D1D2;
+  --color-ash: #F4F4F4;
+  --color-frost: rgba(255, 255, 255, 0.75);
+
+  --font-display: -apple-system, Arial, sans-serif;
+  --font-text: -apple-system, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-hero: 40px;
+  --text-hero-mobile: 28px;
+  --text-result: 28px;
+  --text-product: 17px;
+  --text-ui: 14px;
+  --weight-medium: 500;
+  --weight-regular: 400;
+
+  --radius-control: 4px;
+  --duration: 0.33s;
+  --ease: cubic-bezier(0.5, 0, 0, 0.75);
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+
+  --header-height: 64px;
+  --content-max: 1383px;
+}

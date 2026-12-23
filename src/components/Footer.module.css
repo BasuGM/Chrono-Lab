@@ -1,0 +1,13 @@
+.footer {
+  padding: var(--space-5) var(--space-4);
+  color: var(--color-pewter);
+  font-size: var(--text-ui);
+  font-weight: var(--weight-regular);
+  line-height: 20px;
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding: var(--space-4) var(--space-2);
+  }
+}

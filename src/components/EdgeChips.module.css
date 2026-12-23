@@ -1,0 +1,30 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.chip {
+  min-height: 32px;
+  padding: 4px 16px;
+  border: 3px solid transparent;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--color-pewter);
+  font-size: var(--text-ui);
+  font-weight: var(--weight-regular);
+  line-height: 20px;
+  transition:
+    color var(--duration) var(--ease),
+    background-color var(--duration) var(--ease),
+    border-color var(--duration) var(--ease);
+}
+
+.chip:hover {
+  background: var(--color-ash);
+  color: var(--color-carbon);
+}
+
+.chip:focus-visible {
+  border-color: var(--color-carbon);
+}

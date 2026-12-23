@@ -1,0 +1,110 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  transition: background-color var(--duration) var(--ease);
+}
+
+.clear {
+  background: transparent;
+}
+
+.solid {
+  background: var(--color-frost);
+  backdrop-filter: blur(16px);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: var(--header-height);
+  padding: 0 var(--space-4);
+}
+
+.wordmark {
+  justify-self: start;
+  color: var(--color-carbon);
+  font-size: var(--text-ui);
+  font-weight: var(--weight-medium);
+  line-height: 16.8px;
+  padding: 4px 0;
+  border: 3px solid transparent;
+  border-radius: var(--radius-control);
+  transition: color var(--duration) var(--ease), border-color var(--duration) var(--ease);
+}
+
+.wordmark:focus-visible {
+  border-color: var(--color-carbon);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.navLink,
+.menu,
+.mobileLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 16px;
+  border: 3px solid transparent;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--color-carbon);
+  font-size: var(--text-ui);
+  font-weight: var(--weight-medium);
+  line-height: 16.8px;
+  transition:
+    color var(--duration) var(--ease),
+    background-color var(--duration) var(--ease),
+    border-color var(--duration) var(--ease);
+}
+
+.navLink:hover,
+.menu:hover,
+.mobileLink:hover,
+.active {
+  background: var(--color-ash);
+}
+
+.navLink:focus-visible,
+.menu:focus-visible,
+.mobileLink:focus-visible {
+  border-color: var(--color-carbon);
+}
+
+.menu {
+  display: none;
+  justify-self: end;
+}
+
+.mobile {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .inner {
+    grid-template-columns: 1fr auto;
+    padding: 0 var(--space-2);
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .menu {
+    display: inline-flex;
+  }
+
+  .mobile {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding: 0 var(--space-2) var(--space-2);
+    background: var(--color-white);
+  }
+}

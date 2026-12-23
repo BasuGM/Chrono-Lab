@@ -1,0 +1,65 @@
+/* Tesla-inspired tokens for ChronoLab
+   Extracted from DESIGN-tesla.md */
+
+:root {
+  /* Color */
+  --color-blue: #3E6AE1;           /* Electric Blue — primary CTA only */
+  --color-white: #FFFFFF;
+  --color-carbon: #171A20;         /* headings, nav */
+  --color-graphite: #393C41;       /* body */
+  --color-pewter: #5C5E62;         /* tertiary / links */
+  --color-silver: #8E8E8E;         /* placeholder */
+  --color-cloud: #EEEEEE;
+  --color-pale: #D0D1D2;
+  --color-ash: #F4F4F4;
+
+  /* Type */
+  --font-display: "Universal Sans Display", -apple-system, Arial, sans-serif;
+  --font-text: "Universal Sans Text", -apple-system, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-hero: 40px;
+  --text-product: 17px;
+  --text-ui: 14px;
+  --weight-medium: 500;
+  --weight-regular: 400;
+
+  /* Radius & Motion */
+  --radius-control: 4px;
+  --radius-card: 12px;
+  --duration: 0.33s;
+  --ease: cubic-bezier(0.5, 0, 0, 0.75);
+
+  /* Spacing (8px base) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+}
+
+/* Button baseline */
+.btn-primary {
+  background: var(--color-blue);
+  color: var(--color-white);
+  font-size: var(--text-ui);
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-control);
+  min-height: 40px;
+  padding: 4px 16px;
+  border: 3px solid transparent;
+  transition: border-color var(--duration), background-color var(--duration), color var(--duration);
+}
+
+.btn-secondary {
+  background: var(--color-white);
+  color: var(--color-graphite);
+  font-size: var(--text-ui);
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-control);
+  min-height: 40px;
+  padding: 4px 16px;
+  border: 3px solid transparent;
+  transition: border-color var(--duration), background-color var(--duration), color var(--duration);
+}

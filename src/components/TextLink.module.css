@@ -1,0 +1,26 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 0;
+  border: 3px solid transparent;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--color-pewter);
+  font-family: var(--font-text);
+  font-size: var(--text-ui);
+  font-weight: var(--weight-regular);
+  line-height: 20px;
+  transition:
+    color var(--duration) var(--ease),
+    border-color var(--duration) var(--ease);
+}
+
+.link:hover {
+  color: var(--color-carbon);
+  text-decoration: underline;
+}
+
+.link:focus-visible {
+  border-color: var(--color-carbon);
+}

@@ -1,0 +1,49 @@
+name: Vite CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify ${{ matrix.target }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - target: origin root
+            base_path: ''
+          - target: Pages project path
+            base_path: /Chrono-Lab
+    env:
+      BASE_PATH: ${{ matrix.base_path }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run lint and type checks
+        run: |
+          npm run lint
+          npm run typecheck
+
+      - name: Build the static site
+        run: npm run build
+
+      - name: Confirm the SPA fallback exists
+        run: test -f dist/index.html && test -f dist/404.html
